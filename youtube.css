@@ -2,6 +2,8 @@
 CSS for Stylus extension: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 URLs on domain: youtube.com
 Ver: Stylus 2.4.11 (Aug 2026), tested on desktop and Firefox 148
+
+Just a crude way to hide elements like topbar / sidebars and comment section, and rendering them visible on mouse hover.
 */
 
 #masthead-container, #sections, #footer,

@@ -1,0 +1,38 @@
+/* 
+CSS for Stylus extension
+URLs on domain: youtube.com
+Ver: Stylus 2.4.11 (Aug 2026), tested on desktop and Firefox 148
+*/
+
+#masthead-container, #sections, #footer,
+#secondary, #above-the-fold
+{
+    transition: opacity .15s !important;
+    opacity: 0;
+}
+
+/*
+#dismissible, .dismissed-content {
+    display: none !important;
+}
+*/
+
+#dismiss #dismiss-button, 
+#dismiss .ytd-feed-nudge-renderer,
+#content-wrapper:has(.ytd-feed-nudge-renderer)
+{
+    display: none;
+}
+
+
+@media (hover: hover) {
+    #masthead-container:hover,
+    #sections:hover,
+    #footer:hover,
+    #above-the-fold:hover,   
+    #secondary:hover,
+    #inline-preview-player:hover #secondary
+    {
+        opacity: 1;
+    }
+}

@@ -1,29 +1,29 @@
 /* 
 CSS for Stylus extension: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 URLs on domain: youtube.com
-Ver: Stylus 2.4.11 (Aug 2026), tested on desktop and Firefox 148
+Ver: Stylus 2.4.11 (Aug 2026), tested on desktop Firefox 161
 
 Just a crude way to hide elements like topbar / sidebars and comment section, and rendering them visible on mouse hover.
 */
 
-#masthead-container, #sections, #footer,
-#secondary, #above-the-fold
-{
+#masthead-container,
+#sections,
+#footer,
+#secondary,
+#above-the-fold {
     transition: opacity .15s !important;
     opacity: 0;
 }
 
-/*
-#dismissible, .dismissed-content {
-    display: none !important;
-}
-*/
 
-#dismiss #dismiss-button, 
+#dismiss #dismiss-button,
 #dismiss .ytd-feed-nudge-renderer,
-#content-wrapper:has(.ytd-feed-nudge-renderer)
-{
+#content-wrapper:has(.ytd-feed-nudge-renderer) {
     display: none;
+}
+
+.iv-click-target, #clarify-box {
+    display: none !important;
 }
 
 
@@ -31,10 +31,9 @@ Just a crude way to hide elements like topbar / sidebars and comment section, an
     #masthead-container:hover,
     #sections:hover,
     #footer:hover,
-    #above-the-fold:hover,   
+    #above-the-fold:hover,
     #secondary:hover,
-    #inline-preview-player:hover #secondary
-    {
+    #inline-preview-player:hover #secondary {
         opacity: 1;
     }
 }
